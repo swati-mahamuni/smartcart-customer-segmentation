@@ -1,14 +1,35 @@
-SmartCart Customer Segmentation
+# SmartCart – Customer Segmentation System
 
-This project applies unsupervised machine learning techniques to segment customers based on purchasing behavior.
+Machine learning project to segment customers based on purchasing behavior using unsupervised learning techniques.
 
-Key Steps:
-- Data cleaning and preprocessing
-- Feature engineering (Total Spending, Total Children)
-- Outlier detection and removal
-- PCA for dimensionality reduction
-- Clustering using KMeans and Agglomerative Clustering
-- Evaluation using Elbow Method and Silhouette Score
+## Project Overview
+This project applies clustering algorithms to group customers into different segments based on their spending patterns and demographic features.
 
-Tools:
-Python, Pandas, NumPy, Scikit-learn, Seaborn, Matplotlib
+## Models Used
+- K-Means Clustering
+- Hierarchical (Agglomerative) Clustering
+
+## Workflow
+- Data Cleaning
+- Feature Engineering (Total Spending, Total Children)
+- Exploratory Data Analysis (EDA)
+- Outlier Detection and Removal
+- Feature Scaling
+- PCA (Dimensionality Reduction)
+- Clustering
+- Cluster Analysis
+
+## Evaluation Methods
+- Elbow Method
+- Silhouette Score
+
+## Result
+Identified distinct customer segments based on spending behavior, helping understand high-value and low-value customers.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
